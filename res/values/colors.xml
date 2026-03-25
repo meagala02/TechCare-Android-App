@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary">#135BEC</color>
+    <color name="primary_dark">#0D42B8</color>
+    <color name="primary_light">#4A7BF0</color>
+    
+    <!-- Backgrounds -->
+    <color name="background_light">#F6F6F8</color>
+    <color name="background_dark">#101622</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1C1F27</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary_light">#1E293B</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_light">#64748B</color>
+    <color name="text_secondary_dark">#94A3B8</color>
+    
+    <!-- Status Colors -->
+    <color name="status_received">#F59E0B</color>
+    <color name="status_diagnosing">#A855F7</color>
+    <color name="status_under_repair">#3B82F6</color>
+    <color name="status_ready">#10B981</color>
+    <color name="status_completed">#6B7280</color>
+    
+    <!-- Additional Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="red">#EF4444</color>
+    <color name="green">#10B981</color>
+    <color name="blue">#3B82F6</color>
+    <color name="orange">#F97316</color>
+    <color name="purple">#A855F7</color>
+    <color name="teal">#14B8A6</color>
+    
+    <!-- Border Colors -->
+    <color name="border_light">#E2E8F0</color>
+    <color name="border_dark">#334155</color>
+    
+    <!-- Transparent Overlays -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="overlay_light">#40000000</color>
+</resources>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light">
+
+    <!-- Top Bar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/spacing_lg">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:text="←"
+            android:textSize="@dimen/text_size_xl"
+            android:background="@android:color/transparent"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/new_service_request"
+            android:textSize="@dimen/text_size_lg"
+            android:textStyle="bold"/>
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_lg">
+
+            <!-- Step 1: Device Category -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/select_device_category"
+                android:textSize="@dimen/text_size_lg"
+                android:textStyle="bold"/>
+
+            <RadioGroup
+                android:id="@+id/rgDeviceType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rbSmartphone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/smartphone"
+                    android:padding="@dimen/spacing_md"/>
+
+                <RadioButton
+                    android:id="@+id/rbLaptop"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/laptop"
+                    android:padding="@dimen/spacing_md"/>
+
+                <RadioButton
+                    android:id="@+id/rbTablet"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tablet"
+                    android:padding="@dimen/spacing_md"/>
+
+                <RadioButton
+                    android:id="@+id/rbAppliance"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/appliance"
+                    android:padding="@dimen/spacing_md"/>
+            </RadioGroup>
+
+            <!-- Step 2: Issue Description -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/whats_the_issue"
+                android:textSize="@dimen/text_size_lg"
+                android:textStyle="bold"
+                android:layout_marginTop="@dimen/spacing_xl"/>
+
+            <EditText
+                android:id="@+id/etIssueDescription"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:hint="@string/issue_placeholder"
+                android:gravity="top"
+                android:padding="@dimen/spacing_md"
+                android:background="@color/surface_light"
+                android:inputType="textMultiLine"/>
+
+            <!-- Step 3: Service Method -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/how_to_get_device"
+                android:textSize="@dimen/text_size_lg"
+                android:textStyle="bold"
+                android:layout_marginTop="@dimen/spacing_xl"/>
+
+            <RadioGroup
+                android:id="@+id/rgServiceMethod"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rbPickup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/home_pickup"
+                    android:padding="@dimen/spacing_md"/>
+
+                <RadioButton
+                    android:id="@+id/rbDropoff"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/service_center_dropoff"
+                    android:padding="@dimen/spacing_md"/>
+            </RadioGroup>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/btnSubmit"
+        style="@style/Widget.TechCare.Button.Primary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/submit_request"
+        android:layout_margin="@dimen/spacing_lg"/>
+
+</LinearLayout>

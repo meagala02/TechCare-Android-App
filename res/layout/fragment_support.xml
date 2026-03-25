@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light"
+    android:padding="@dimen/spacing_lg"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/support_center"
+        android:textSize="@dimen/text_size_xxl"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/how_can_we_help"
+        android:textColor="@color/text_secondary_light"
+        android:layout_marginTop="@dimen/spacing_sm"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Contact support for assistance"
+        android:textColor="@color/text_secondary_light"
+        android:textSize="@dimen/text_size_md"
+        android:layout_marginTop="@dimen/spacing_xl"/>
+
+</LinearLayout>

@@ -1,0 +1,83 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Base.Theme.TechCare" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/primary</item>
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="android:textColorPrimary">@color/text_primary_light</item>
+        <item name="android:textColorSecondary">@color/text_secondary_light</item>
+        <item name="android:statusBarColor">@color/background_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.TechCare" parent="Base.Theme.TechCare" />
+    
+    <!-- Button Styles -->
+    <style name="Widget.TechCare.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/text_size_base</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="cornerRadius">@dimen/radius_lg</item>
+        <item name="android:elevation">@dimen/card_elevation</item>
+    </style>
+    
+    <style name="Widget.TechCare.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/primary</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textSize">@dimen/text_size_base</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="cornerRadius">@dimen/radius_lg</item>
+    </style>
+    
+    <!-- Card Style -->
+    <style name="Widget.TechCare.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">@dimen/radius_lg</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/surface_light</item>
+    </style>
+    
+    <!-- Text Styles -->
+    <style name="TextAppearance.TechCare.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textSize">@dimen/text_size_hero</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    
+   <style name="TextAppearance.TechCare.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textSize">@dimen/text_size_xxl</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    
+    <style name="TextAppearance.TechCare.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_primary_light</item>
+        <item name="android:textSize">@dimen/text_size_base</item>
+    </style>
+    
+    <style name="TextAppearance.TechCare.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/text_secondary_light</item>
+        <item name="android:textSize">@dimen/text_size_sm</item>
+    </style>
+    
+    <!-- Input Field Style -->
+    <style name="Widget.TechCare.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="hintTextColor">@color/text_secondary_light</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_lg</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_lg</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_lg</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_lg</item>
+    </style>
+    
+    <!-- Bottom Navigation Style -->
+    <style name="Widget.TechCare.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemIconTint">@color/primary</item>
+        <item name="itemTextColor">@color/primary</item>
+        <item name="android:background">@color/surface_light</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+</resources>
